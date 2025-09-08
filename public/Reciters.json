@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Abdul Rahman Al-Sudais",
+    "job": "Imam of Masjid al-Haram",
+    "country": "Saudi Arabia",
+    "profile": "https://en.wikipedia.org/wiki/Abdul_Rahman_Al-Sudais",
+    "image": "/image/Abdul-Rahman-Al-Sudais1.webp"
+  },
+  {
+    "name": "Maher Al-Muaiqly (Shuraim)",
+    "job": "Imam of Masjid al-Haram",
+    "country": "Saudi Arabia",
+    "profile": "https://en.wikipedia.org/wiki/Maher_Al-Muaiqly",
+    "image": "/image/Maher Al-Muaiqly (Shuraim).webp"
+  },
+  {
+    "name": "Mishary Rashid Alafasy",
+    "job": "Imam, Qur'an Reciter, Nasheed Artist",
+    "country": "Kuwait",
+    "profile": "https://en.wikipedia.org/wiki/Mishary_Rashid_Alafasy",
+    "image": "/image/Mishary Rashid Alafasy.webp"
+  },
+  {
+    "name": "Ali Abdul-Rahman Al-Huthaify",
+    "job": "Imam of Masjid an-Nabawi",
+    "country": "Saudi Arabia",
+    "profile": "https://en.wikipedia.org/wiki/Ali_Abdur-Rahman_al-Huthaify",
+    "image": "/image/Ali Abdul-Rahman Al-Huthaify.webp"
+  },
+  {
+    "name": "Saad Al-Ghamdi",
+    "job": "Qur'an Reciter, Imam",
+    "country": "Saudi Arabia",
+    "profile": "https://en.wikipedia.org/wiki/Saad_al-Ghamdi",
+    "image": "/image/Saad Al-Ghamdi.jpg"
+  },
+  {
+    "name": "Abdul Basit Abdul Samad",
+    "job": "Qur'an Reciter",
+    "country": "Egypt",
+    "profile": "https://en.wikipedia.org/wiki/Abdul_Basit_Abdul_Samad",
+    "image": "/image/Abdul Basit Abdul Samad.png"
+  },
+  {
+    "name": "Muhammad Ayyub",
+    "job": "Qur'an Reciter, Imam",
+    "country": "Saudi Arabia",
+    "profile": "https://en.wikipedia.org/wiki/Muhammad_Ayyub",
+    "image": "/image/Muhammad Ayyub.jfif"
+  },
+  {
+    "name": "Yasser Al-Dosari",
+    "job": "Qur'an Reciter, Imam",
+    "country": "Saudi Arabia",
+    "profile": "https://en.wikipedia.org/wiki/Yasser_Al-Dosari",
+    "image": "/image/Yasser Al-Dosari.webp"
+  },
+{
+  "name": "Abu Bakr Al-Shatri",
+  "job": "Qur'an Reciter, Imam",
+  "country": "Saudi Arabia",
+  "profile": "https://en.wikipedia.org/wiki/Abu_Bakr_Al-Shatri",
+  "image": "/image/Abu Bakr Al-Shatri.jfif"
+},
+  {
+    "name": "Hani Ar-Rifai",
+    "job": "Qur'an Reciter, Imam",
+    "country": "Saudi Arabia",
+    "profile": "https://en.wikipedia.org/wiki/Hani_Ar-Rifai",
+    "image": "/image/Hani Ar-Rifai.webp"
+  }
+]
